@@ -5,6 +5,17 @@ Full binary tarball is on Google Drive (GitHub contents API cannot hold 100MB+).
 
 ## Latest
 
+- **2026-11-29** v0.3.1 full-skill-library-vacuum (forced ≤8 MiB split, full tarball)
+  - Drive folder: https://drive.google.com/drive/folders/1MBIcnpM1ZpeTACUVmjG5lP2pmMkA-Cwg (id: 1MBIcnpM1ZpeTACUVmjG5lP2pmMkA-Cwg)
+  - Source sha256: e03640ef6608e7425a7de9f585ce6fc4d4bb9858065500c0f27001f727bf7399
+  - Size: ~260M compressed (33 binary chunks all ≤8 MiB)
+  - Listing: snapshots/2026-11-29/SKILL_TREE_LISTING_2026-11-29.txt (full on Drive)
+  - Receipt: [snapshots/2026-11-29/RECEIPT.md](snapshots/2026-11-29/RECEIPT.md)
+  - Manifest: [snapshots/2026-11-29/MANIFEST_full_v0.3.1_2026-11-29.md](snapshots/2026-11-29/MANIFEST_full_v0.3.1_2026-11-29.md)
+  - GitHub: https://github.com/jameswilsonotr-ship-it/sovereign-skills-archive/tree/main/snapshots/2026-11-29
+  - Skills: 36 server-skills. All chunks ≤8 MiB for Vesper.
+  - debug_outcome=success (Drive + GitHub text receipts)
+
 - **2026-11-28** v0.3.1 full-skill-library-vacuum (forced ≤8 MiB split, full tarball)
   - Drive folder: https://drive.google.com/drive/folders/1ZmCJ90Xdjf9ZY97b-wNa4kLLppEkLonq (id: 1ZmCJ90Xdjf9ZY97b-wNa4kLLppEkLonq)
   - Source sha256: 40f455433e4792ae724fba2614fbae2e95189c66925f5c6026faf38e9cee051b
