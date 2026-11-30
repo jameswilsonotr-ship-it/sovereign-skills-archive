@@ -15,6 +15,7 @@ Full binary tarball is on Google Drive (GitHub contents API cannot hold 100MB+).
   - GitHub: https://github.com/jameswilsonotr-ship-it/sovereign-skills-archive/tree/main/snapshots/2026-11-29
   - Skills: 36 server-skills. All chunks ≤8 MiB for Vesper.
   - debug_outcome=success (Drive + GitHub text receipts)
+  - Grok Bot paper skills pack added to the private skills vault: [snapshots/2026-11-29/GROKBOT_PACK_RECEIPT.md](snapshots/2026-11-29/GROKBOT_PACK_RECEIPT.md)
 
 - **2026-11-28** v0.3.1 full-skill-library-vacuum (forced ≤8 MiB split, full tarball)
   - Drive folder: https://drive.google.com/drive/folders/1ZmCJ90Xdjf9ZY97b-wNa4kLLppEkLonq (id: 1ZmCJ90Xdjf9ZY97b-wNa4kLLppEkLonq)
