@@ -1,0 +1,283 @@
+{
+  "version": 2,
+  "hub": "awesome-gemini-fleet-orchestrator",
+  "skills": {
+    "cloudflare-api-codemode-mcp": {
+      "rank": 1,
+      "repo": "cloudflare/mcp",
+      "url": "https://github.com/cloudflare/mcp",
+      "license": "Apache-2.0",
+      "endpoint": "https://mcp.cloudflare.com/mcp",
+      "secrets": [
+        "CLOUDFLARE_API_TOKEN (or OAuth 2.1)"
+      ],
+      "path": "skills/cloudflare-api-codemode-mcp/SKILL.md"
+    },
+    "cloudflare-agents-sdk-workers": {
+      "rank": 2,
+      "repo": "cloudflare/agents",
+      "url": "https://github.com/cloudflare/agents",
+      "license": "MIT",
+      "endpoint": "https://<worker>.061513.xyz/mcp",
+      "secrets": [
+        "CLOUDFLARE_API_TOKEN",
+        "MCP_BEARER_TOKEN"
+      ],
+      "path": "skills/cloudflare-agents-sdk-workers/SKILL.md"
+    },
+    "cloudflare-product-remote-mcp": {
+      "rank": 3,
+      "repo": "cloudflare/mcp-server-cloudflare",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "license": "Apache-2.0",
+      "endpoint": "https://docs.mcp.cloudflare.com/mcp",
+      "secrets": [
+        "none (docs) / CLOUDFLARE_API_TOKEN (browser, containers)"
+      ],
+      "path": "skills/cloudflare-product-remote-mcp/SKILL.md"
+    },
+    "grokbot-dev-directory-mcp": {
+      "rank": 4,
+      "repo": "ZeroPointRepo/GrokBotDev",
+      "url": "https://github.com/ZeroPointRepo/GrokBotDev",
+      "license": "MIT / CC-BY-4.0",
+      "endpoint": "https://mcp.grokbot.dev/mcp",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/grokbot-dev-directory-mcp/SKILL.md"
+    },
+    "google-official-agent-skills": {
+      "rank": 5,
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "license": "Apache-2.0",
+      "endpoint": "https://github.com/google/skills",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/google-official-agent-skills/SKILL.md"
+    },
+    "jupyter-gpu-sandbox-mcp": {
+      "rank": 6,
+      "repo": "datalayer/jupyter-mcp-server",
+      "url": "https://github.com/datalayer/jupyter-mcp-server",
+      "license": "BSD-3-Clause",
+      "endpoint": "https://mcp.datalayer.run/mcp (or self-hosted /mcp)",
+      "secrets": [
+        "JUPYTER_TOKEN (or CODE_SANDBOX_PROXY_TOKEN)"
+      ],
+      "path": "skills/jupyter-gpu-sandbox-mcp/SKILL.md"
+    },
+    "obsidian-surgical-vault-mcp": {
+      "rank": 7,
+      "repo": "cyanheads/obsidian-mcp-server",
+      "url": "https://github.com/cyanheads/obsidian-mcp-server",
+      "license": "Apache-2.0",
+      "endpoint": "http://127.0.0.1:3010/mcp (or stdio)",
+      "secrets": [
+        "OBSIDIAN_API_KEY",
+        "MCP_AUTH_SECRET_KEY (if HTTP)"
+      ],
+      "path": "skills/obsidian-surgical-vault-mcp/SKILL.md"
+    },
+    "mcpvault-daemonless-obsidian": {
+      "rank": 8,
+      "repo": "bitbonsai/mcpvault",
+      "url": "https://github.com/bitbonsai/mcpvault",
+      "license": "MIT",
+      "endpoint": "stdio (`npx @bitbonsai/mcpvault@latest`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/mcpvault-daemonless-obsidian/SKILL.md"
+    },
+    "duckdb-motherduck-lake-mcp": {
+      "rank": 9,
+      "repo": "motherduckdb/mcp-server-motherduck",
+      "url": "https://github.com/motherduckdb/mcp-server-motherduck",
+      "license": "MIT",
+      "endpoint": "http://localhost:8000/mcp (or stdio `uvx mcp-server-motherduck`)",
+      "secrets": [
+        "none (local) / MOTHERDUCK_TOKEN (md: cloud)"
+      ],
+      "path": "skills/duckdb-motherduck-lake-mcp/SKILL.md"
+    },
+    "sqlite-sidecar-mcp": {
+      "rank": 10,
+      "repo": "jparkerweb/mcp-sqlite",
+      "url": "https://github.com/jparkerweb/mcp-sqlite",
+      "license": "MIT",
+      "endpoint": "stdio (`npx -y mcp-sqlite`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/sqlite-sidecar-mcp/SKILL.md"
+    },
+    "dex-pii-firewalled-analytics": {
+      "rank": 11,
+      "repo": "exmergo/dex",
+      "url": "https://github.com/exmergo/dex",
+      "license": "Apache-2.0",
+      "endpoint": "CLI (`exmergo-dex-core[duckdb]`) + `gemini-extension.json`",
+      "secrets": [
+        "none (local DuckDB) / DB credentials if remote"
+      ],
+      "path": "skills/dex-pii-firewalled-analytics/SKILL.md"
+    },
+    "dsh-skills-anywhere-router": {
+      "rank": 12,
+      "repo": "noteflowai/dsh-skills-anywhere",
+      "url": "https://github.com/noteflowai/dsh-skills-anywhere",
+      "license": "MIT",
+      "endpoint": "stdio (`npx -y dsh-skills-anywhere@0.19.0 mcp`)",
+      "secrets": [
+        "none (optional GITHUB_TOKEN for private repos)"
+      ],
+      "path": "skills/dsh-skills-anywhere-router/SKILL.md"
+    },
+    "vercel-open-skills-cli": {
+      "rank": 13,
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "license": "MIT",
+      "endpoint": "CLI (`npx skills@1.9.1`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/vercel-open-skills-cli/SKILL.md"
+    },
+    "magents-cross-agent-bus": {
+      "rank": 14,
+      "repo": "abnegate/magents",
+      "url": "https://github.com/abnegate/magents",
+      "license": "MIT",
+      "endpoint": "stdio (`magents mcp`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/magents-cross-agent-bus/SKILL.md"
+    },
+    "vicem-context-baton-diet": {
+      "rank": 15,
+      "repo": "Rakkunn/vicem",
+      "url": "https://github.com/Rakkunn/vicem",
+      "license": "MIT",
+      "endpoint": "stdio (`npx -y vicem-cli mcp`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/vicem-context-baton-diet/SKILL.md"
+    },
+    "bernstein-policy-governor": {
+      "rank": 16,
+      "repo": "chernistry/bernstein",
+      "url": "https://github.com/chernistry/bernstein",
+      "license": "Apache-2.0",
+      "endpoint": "https://mcp.bernstein.run (read-only receipt verafier)",
+      "secrets": [
+        "none (local / mcp.bernstein.run) / BERNSTEIN_AUTH_TOKEN (remote daemon)"
+      ],
+      "path": "skills/bernstein-policy-governor/SKILL.md"
+    },
+    "ponder-coverage-deliberation": {
+      "rank": 17,
+      "repo": "Quinnod345/ponder",
+      "url": "https://github.com/Quinnod345/ponder",
+      "license": "MIT",
+      "endpoint": "CLI (`npx @quinnod345/ponder`)",
+      "secrets": [
+        "none (keep PONDER_OCA=off default)"
+      ],
+      "path": "skills/ponder-coverage-deliberation/SKILL.md"
+    },
+    "asitis-steering-skill-linter": {
+      "rank": 18,
+      "repo": "Katta041/asitis-agent-tools",
+      "url": "https://github.com/Katta041/asitis-agent-tools",
+      "license": "MIT",
+      "endpoint": "stdio (`npx -y @asitis/mcp@0.4.3 --root /path`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/asitis-steering-skill-linter/SKILL.md"
+    },
+    "bulkhead-multi-agent-guard": {
+      "rank": 19,
+      "repo": "dooly6276/claude-bulkhead",
+      "url": "https://github.com/dooly6276/claude-bulkhead",
+      "license": "MIT",
+      "endpoint": "CLI (`npx claude-bulkhead`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/bulkhead-multi-agent-guard/SKILL.md"
+    },
+    "recall-wikilink-memory-mcp": {
+      "rank": 20,
+      "repo": "fainir/recall",
+      "url": "https://github.com/fainir/recall",
+      "license": "MIT",
+      "endpoint": "stdio (`npx -y @fainir/recall@0.3.0 --read-only`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/recall-wikilink-memory-mcp/SKILL.md"
+    },
+    "superpowers-tdd-spec-workflow": {
+      "rank": 21,
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "endpoint": "https://github.com/obra/superpowers",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/superpowers-tdd-spec-workflow/SKILL.md"
+    },
+    "agentic-awesome-skills-catalog": {
+      "rank": 22,
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "license": "MIT / CC-BY-4.0",
+      "endpoint": "https://github.com/sickn33/agentic-awesome-skills",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/agentic-awesome-skills-catalog/SKILL.md"
+    },
+    "chisle-token-mcp-compressor": {
+      "rank": 23,
+      "repo": "JayPokale/Chisle",
+      "url": "https://github.com/JayPokale/Chisle",
+      "license": "MIT",
+      "endpoint": "stdio wrapper (`npx chisle@3.14.2 mcp wrap <cmd>`)",
+      "secrets": [
+        "none"
+      ],
+      "path": "skills/chisle-token-mcp-compressor/SKILL.md"
+    },
+    "last30days-live-signal-recon": {
+      "rank": 24,
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "license": "MIT",
+      "endpoint": "https://github.com/mvanhorn/last30days-skill",
+      "secrets": [
+        "none (core 8+ sources) / optional SCRAPECREATORS_API_KEY"
+      ],
+      "path": "skills/last30days-live-signal-recon/SKILL.md"
+    },
+    "hyperframes-html-to-mp4": {
+      "rank": 25,
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "endpoint": "CLI (`npx hyperframes render`)",
+      "secrets": [
+        "none (local/Colab CLI)"
+      ],
+      "path": "skills/hyperframes-html-to-mp4/SKILL.md"
+    }
+  }
+}
