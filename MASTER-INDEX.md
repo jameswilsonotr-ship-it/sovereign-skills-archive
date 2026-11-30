@@ -17,6 +17,7 @@ Full binary tarball is on Google Drive (GitHub contents API cannot hold 100MB+).
   - debug_outcome=success (Drive + GitHub text receipts)
   - Grok Bot paper skills pack added to the private skills vault: [snapshots/2026-11-29/GROKBOT_PACK_RECEIPT.md](snapshots/2026-11-29/GROKBOT_PACK_RECEIPT.md)
   - Grok Bot skills awesome-gemini-fleet-orchestrator and situational-reports added to the private skills vault: [snapshots/2026-11-29/GROKBOT_ORCHESTRATOR_AND_SITREP_RECEIPT.md](snapshots/2026-11-29/GROKBOT_ORCHESTRATOR_AND_SITREP_RECEIPT.md)
+  - Grok Bot 25 Awesome-Gemini derived skills added to the private skills vault (receipt only): [snapshots/2026-11-29/GROKBOT_DERIVED_25_RECEIPT.md](snapshots/2026-11-29/GROKBOT_DERIVED_25_RECEIPT.md)
 
 - **2026-11-28** v0.3.1 full-skill-library-vacuum (forced ≤8 MiB split, full tarball)
   - Drive folder: https://drive.google.com/drive/folders/1ZmCJ90Xdjf9ZY97b-wNa4kLLppEkLonq (id: 1ZmCJ90Xdjf9ZY97b-wNa4kLLppEkLonq)
