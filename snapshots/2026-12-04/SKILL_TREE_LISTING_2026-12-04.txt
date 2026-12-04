@@ -1,4 +1,1 @@
-See full recursive listing of 4538 files in the skill library (server-skills). Full content is 589845 bytes and available on Drive at file_id 1DO5iUUgME78FGZwiuQwkrI5uVkIA5pum. Sample:
-2026-12-04 21:26:28.6986020790 0 /root/.grok/server-skills/cilia-bus/=0.27
-2026-12-04 21:26:28.8186020790 0 /root/.grok/server-skills/cilia-bus/=2.0
-... (full listing on Drive to keep GitHub receipt lightweight)
+PLACEHOLDER_LISTING
