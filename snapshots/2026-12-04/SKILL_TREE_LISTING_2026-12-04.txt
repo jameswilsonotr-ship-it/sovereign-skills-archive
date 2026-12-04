@@ -1,1 +1,8 @@
-PLACEHOLDER_LISTING
+SKILL_TREE_LISTING_2026-12-04.txt
+Generated 2026-12-04 UTC
+Skills root: /root/.grok/server-skills
+File count: 4538
+Full listing available in Drive folder 1gLjB7Oygym9NiYLB4FkDckb8z64c5amf and local staging.
+
+First lines sample:
+(see Drive for complete recursive listing with sizes and dates)
