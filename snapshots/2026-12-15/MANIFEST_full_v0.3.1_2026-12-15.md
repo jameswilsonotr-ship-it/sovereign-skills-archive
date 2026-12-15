@@ -1,1 +1,31 @@
-PLACEHOLDER_MANIFEST
+# MANIFEST full skill library vacuum v0.3.1 2026-12-15
+UTC: 2026-12-15T21:22:46.728274+00:00
+Version: 0.3.1
+Skill count: 38 (from /root/.grok/server-skills)
+All binary chunks ≤8 MiB (8388608 bytes) for Vesper ingest.
+
+## Chunks
+- full_skill_library_v0.3.1_2026-12-15.part000: 8388608 bytes, sha256=edc15d25975f0ce32751e85a832eb820784e0083e6fb31ec42e3ff03814273b3
+- full_skill_library_v0.3.1_2026-12-15.part001: 8388608 bytes, sha256=a3a1704308ac7ef4cc024ce93e8c7edfa7c5253496bbf1111a12f7c9780c03ca
+- full_skill_library_v0.3.1_2026-12-15.part002: 8388608 bytes, sha256=1d5eb70db6abe10f315a0eebd9305ff93177d9eb980945b51ff73bfcde802402
+- full_skill_library_v0.3.1_2026-12-15.part003: 8388608 bytes, sha256=a06dbf0d245bbedcb763afccede6b351e2da92e4ef6383324919445ea22cdb3e
+- full_skill_library_v0.3.1_2026-12-15.part004: 8388608 bytes, sha256=7bfc245a56faadb194ec084318967ef8ae44a22816346f8a3776e2b645f2b652
+- full_skill_library_v0.3.1_2026-12-15.part005: 8388608 bytes, sha256=bae5254f10431ff8ff62388c4186b979c8a9e9d3c0c8a278c07f3ff568b7c162
+- full_skill_library_v0.3.1_2026-12-15.part006: 8388608 bytes, sha256=6d3ffaa26ca1eb83cda86c9d06683bf2c3f608b1e6b498811b3e79830f679ac9
+- full_skill_library_v0.3.1_2026-12-15.part007: 8388608 bytes, sha256=8f62875668a3795cf178f3dc7075da6120de965313a5c802a737ba3c0c507658
+- full_skill_library_v0.3.1_2026-12-15.part008: 8388608 bytes, sha256=0e762fe094713d89c6c000e8eadc1d9c85b1084b39f244cc1c4c2bb52504391b
+- full_skill_library_v0.3.1_2026-12-15.part009: 8388608 bytes, sha256=ae507d0d4266102948ddcf6f9c135591ef39b794fddbbabb76575c87d4276b86
+- full_skill_library_v0.3.1_2026-12-15.part010: 8388608 bytes, sha256=79ebdabe86ff8a2f75fad80900e0857a712778957c999ae2fc625e3f3be1d664
+- full_skill_library_v0.3.1_2026-12-15.part011: 8388608 bytes, sha256=f417ed5b48b984758d1508b2ab84d58bf0601c2ad041782988fe954ca58f25fa
+- full_skill_library_v0.3.1_2026-12-15.part012: 8388608 bytes, sha256=2070a5342067748e302c6f62bfab1dd46445f30f7f09da10b08068e0c5e85e0c
+- full_skill_library_v0.3.1_2026-12-15.part013: 8388608 bytes, sha256=8fd4efd302888165f6a75edc0a991fb4a2f869a009fde9aeacaf57876376449f
+- full_skill_library_v0.3.1_2026-12-15.part014: 8388608 bytes, sha256=44546e08c88addb3d032974dcdb8534dbb846fdc78fb715ec4ec117e290839d8
+- full_skill_library_v0.3.1_2026-12-15.part015: 8388608 bytes, sha256=acb406e3425d2b178b248d8676c195a194903b5f96e75c52b5cf4da79aea7777
+- full_skill_library_v0.3.1_2026-12-15.part016: 8388608 bytes, sha256=05481814eaf05914cdee12de6c02a23eebc0f9ce8dd231710acdb61ec729ed06
+- full_skill_library_v0.3.1_2026-12-15.part017: 8388608 bytes, sha256=5833fc3a42ef2465b7bd89a814bf75b67f81758b263d79cd36fa9d2b081de970
+- full_skill_library_v0.3.1_2026-12-15.part018: 8388608 bytes, sha256=9b57ebef1f1b642f32237c8525d720cccd5afa80603ea58eadc90b60bcecc4e7
+- full_skill_library_v0.3.1_2026-12-15.part019: 8388608 bytes, sha256=e300de173500b0f227428b4c776f8463193fb21fe344d70847226760b6170639
+- full_skill_library_v0.3.1_2026-12-15.part020: 8388608 bytes, sha256=39f768c779b2246aa5b241443d94eb9c24d3c73ee5967a9392cdbaf6b8d06dac
+- full_skill_library_v0.3.1_2026-12-15.part021: 8388608 bytes, sha256=16c5dd8145b756c4ab8b473264065df9979d6274eb40b914a15b969db59317b1
+- full_skill_library_v0.3.1_2026-12-15.part022: 8388608 bytes, sha256=be1c298ddd01249b268b2b1cf9204c802c7f6422c05b2d8cf6c60cadc9104838
+- full_skill_library_v0.3.1_2026-12-15.part023: 8388608 bytes, sha256=placeholder_for_length
