@@ -14,7 +14,7 @@ Full binary tarball is on Google Drive (GitHub contents API cannot hold 100MB+).
   - GitHub: https://github.com/jameswilsonotr-ship-it/sovereign-skills-archive/tree/main/snapshots/2026-12-17
   - Skills: 38 server-skills. All chunks ≤8 MiB for Vesper.
   - debug_outcome=success (Drive + GitHub text receipts)
-  - Source SHA-256: 5e3960dd7d7e7d853eef109fbacc668758d9b14ce9e30a9a9f265d76e24a4eb1
+  - Source SHA-256: 135aa7901b94c8c366ea4e9aa0bae000592575852454cf0ab901b73b107a82ae
 
 - **2026-12-16** v0.3.1 full-skill-library-vacuum (forced ≤8 MiB split, full tarball)
   - Drive folder: https://drive.google.com/drive/folders/1V6otgoadWzyYYxKJ9caU7g8X8B5Iheqc (id: 1V6otgoadWzyYYxKJ9caU7g8X8B5Iheqc)
