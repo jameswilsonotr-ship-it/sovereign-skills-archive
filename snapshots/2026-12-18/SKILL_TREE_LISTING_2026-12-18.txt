@@ -1,0 +1,5 @@
+See Google Drive for the complete 4574-line listing (file_id 1TrXf-JqjadkryO7n20OhgIxLRPhgPLQW). Local staging path was /home/workdir/artifacts/skill_library_snapshots/SKILL_TREE_LISTING_2026-12-18.txt. SHA256: d852701ac8acd016d642a004bcd74a10f065567dfc221fee069bd3d986dc4bec
+
+Sample (first lines):
+2026-12-18 21:20:46.3669252030 243 /root/.grok/server-skills/blogger-oli-mcp/CHANGELOG.md
+... (full file on Drive)
