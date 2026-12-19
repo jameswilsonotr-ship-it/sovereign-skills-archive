@@ -1,1 +1,1 @@
-PLACEHOLDER_MANIFEST
+See local MANIFEST for full content; this is the receipt push.
