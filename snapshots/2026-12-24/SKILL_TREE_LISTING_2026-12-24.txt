@@ -1,1 +1,11 @@
-PLACEHOLDER_LISTING
+SKILL_TREE_LISTING_2026-12-24.txt — full descriptive recursive listing (4575 lines, 593902 bytes)
+
+Full content is on Google Drive (file_id: 18k4AbCL8BxE0O5T3S_L2LVHAXmiCvdIG)
+sha256: a0e5970795e7b9559ddf13819b363b90a3285343bff910d85850e1e2335638a3
+
+Sample (first lines):
+2026-12-24 21:20:51.9488411290 243 /root/.grok/server-skills/blogger-oli-mcp/CHANGELOG.md
+2026-12-24 21:20:51.9608411290 0 /root/.grok/server-skills/cilia-bus/=0.27
+... (full listing available in Drive folder 1beW1-15XE43G6eKx3-qy8DMkm7asrnQ7)
+
+All 38 skill slugs covered under /root/.grok/server-skills.
