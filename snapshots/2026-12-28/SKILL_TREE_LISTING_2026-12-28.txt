@@ -1,0 +1,8 @@
+Full descriptive listing (4575 lines, 580K) uploaded to Google Drive.
+Drive file_id: 1uazzCOwoB9HXQM7Yigy3LLQzliALseKM
+Folder: https://drive.google.com/drive/folders/1Jlgil3o0HRSbawFgVf3nlzjaWxKHCh7a
+
+Sample (first lines):
+2026-12-28 21:21:00.000000000 4096 /root/.grok/server-skills/blogger-oli-mcp
+...
+[truncated; see Drive for complete recursive listing of all skill files]
