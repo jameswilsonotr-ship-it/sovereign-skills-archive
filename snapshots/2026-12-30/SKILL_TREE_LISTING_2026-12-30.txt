@@ -1,1 +1,8 @@
-PLACEHOLDER_LISTING
+2026-12-30 21:19:13.5848620850 243 /root/.grok/server-skills/blogger-oli-mcp/CHANGELOG.md
+2026-12-30 21:19:13.6248620850 715 /root/.grok/server-skills/blogger-oli-mcp/README.md
+2026-12-30 21:19:13.6728620850 2197 /root/.grok/server-skills/blogger-oli-mcp/SKILL.md
+... (full 4576-line / 594KB listing of every file with date/size/path is in Google Drive folder 1D6NRlKo4R1Xbe0lHCQvsiyWAPl3TdXgT / SKILL_TREE_LISTING_2026-12-30.txt )
+
+Skill count: 38
+Source: /root/.grok/server-skills
+All binary chunks ≤8 MiB uploaded to same Drive folder.
